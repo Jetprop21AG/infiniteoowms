@@ -44,7 +44,7 @@ const DockActivity = () => {
     const fetchIncomingOrders = async () => {
       try {
         const { data, error } = await supabase
-          .from("incoming_orders  ")
+          .from("incoming_orders")
           .select("*")
           .eq("status", "Unloading");
 
